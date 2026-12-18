@@ -1,0 +1,9 @@
+Metric,Value
+Total Customers,10.0
+Total Orders,15.0
+Total Payment Records,17.0
+Total Refund Records,6.0
+Unpaid / Underpaid Orders,4.0
+Duplicate Payment References,2.0
+Excess Refund Orders,1.0
+Estimated Revenue Leakage,6900.0
